@@ -1,0 +1,4 @@
+# Lecturer accounts that maintain the question bank
+# LECTURER|id|name|email|department|office
+LECTURER|E4410|Dr. Farah binti Osman|farah.osman@um.edu.my|Faculty of Computer Science|Room 3.12
+LECTURER|E4411|Mr. Lim Chee Keong|lim.chee@um.edu.my|Faculty of Computer Science|Room 2.08

@@ -1,0 +1,13 @@
+# Runtime activity log
+LOG|2026-12-04 10:20|Aina Sofea finished A-1001 (3/6)
+LOG|2026-12-06 14:10|Daniel Tan finished A-1002 (5/6)
+LOG|2026-12-08 09:45|Aina Sofea finished A-1003 (6/6)
+LOG|2026-12-09 16:25|Nurul Izzah finished A-1004 (3/6)
+LOG|2026-12-10 11:15|Tutor explained 2 wrong answer(s) of A-1004
+LOG|2026-12-10 16:11|System started: loaded 5 students, 24 questions, 11 concept notes, 6 attempts from data
+LOG|2026-12-10 16:11|S2024001 started a 5-question quiz on Java Basics
+LOG|2026-12-10 16:11|S2024001 finished A-1007 (3/5, 60%)
+LOG|2026-12-10 16:11|AI answer for S2024001: What does the final keyword do? (53%)
+LOG|2026-12-10 16:11|AI answer for S2024001: explain Q014 (93%)
+LOG|2026-12-10 16:11|Tutor explained A-1007 for S2024001
+LOG|2026-12-10 16:12|System started: loaded 5 students, 24 questions, 11 concept notes, 7 attempts from D:\Deepseek\StudyTutor\data

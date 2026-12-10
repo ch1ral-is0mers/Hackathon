@@ -1,0 +1,6 @@
+# Study topics
+# TOPIC|id|name|description
+TOPIC|T01|Java Basics|Types, variables, operators and simple expressions.
+TOPIC|T02|Loops and Arrays|for, while, do-while and single and two dimensional arrays.
+TOPIC|T03|Object-Oriented Java|Classes, inheritance, overriding and abstract classes.
+TOPIC|T04|Exceptions and File I/O|try/catch/finally, checked exceptions and text files.

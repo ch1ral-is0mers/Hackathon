@@ -1,0 +1,7 @@
+# FOP Study Tutor - student accounts
+# STUDENT|matric|name|email|programme|year
+STUDENT|S2024001|Aina Sofea binti Rahman|ainasofea@siswa.um.edu.my|Information Systems|2
+STUDENT|S2024002|Daniel Tan Wei Ming|danieltan@siswa.um.edu.my|Computer Science|1
+STUDENT|S2024003|Nurul Izzah binti Azman|nurulizzah@siswa.um.edu.my|Software Engineering|2
+STUDENT|S2024004|Arjun Nair|arjun.nair@siswa.um.edu.my|Data Science|1
+STUDENT|S2024005|Mei Ling Tan|meiling@siswa.um.edu.my|Computer Science|2

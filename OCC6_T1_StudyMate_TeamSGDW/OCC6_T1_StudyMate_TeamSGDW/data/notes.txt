@@ -1,0 +1,13 @@
+# Concept notes quoted by the AI tutor
+# NOTE|id|topicId|title|keywords|body
+NOTE|N01|T01|The final keyword|final,constant,reassign,immutable|A final variable can be assigned only once. For an object the reference is final, not the object itself. Constants are usually static final and written in capitals.
+NOTE|N02|T01|Primitive and reference types|primitive,reference,string,int,char,boolean|Java has eight primitive types (byte, short, int, long, float, double, char, boolean). Everything else, including String and arrays, is a reference type.
+NOTE|N03|T02|for, while and do-while|for,while,loop,iteration,condition|A for loop is used when the number of iterations is known, a while loop when it depends on a condition. while checks the condition first; do-while checks after the body, so it always runs once.
+NOTE|N04|T02|Array length and indexes|array,length,index,element,bounds|An array has a fixed length chosen at creation. Indexes start at 0 and the last valid index is length - 1; the length field tells you how many elements exist.
+NOTE|N05|T02|The enhanced for loop|enhanced,for-each,iterate,array,foreach|for (Type v : array) visits every element in order. v is a copy of the element, so assigning to v does not change the array itself.
+NOTE|N06|T03|Inheritance and super|extends,inherit,super,parent,constructor|extends creates an is-a relationship. super(...) calls the parent constructor and super.method() calls the parent version of an overridden method.
+NOTE|N07|T03|Overriding and overloading|override,overload,signature,annotation|An override keeps the same name and parameter list as the parent method. An overload uses the same name with different parameters. @Override is optional but lets the compiler check the signature.
+NOTE|N08|T03|Abstract classes|abstract,instantiate,interface,subclass|An abstract class cannot be instantiated with new. It can declare abstract methods that every concrete subclass must implement.
+NOTE|N09|T04|try, catch and finally|try,catch,finally,exception,block|try holds the risky code, catch handles a matching exception, and finally always runs. finally is the right place to close files or other resources.
+NOTE|N10|T04|Checked exceptions|checked,unchecked,runtime,throws,exception|Checked exceptions extend Exception but not RuntimeException; the compiler requires them to be caught or declared with throws. Unchecked exceptions extend RuntimeException.
+NOTE|N11|T04|Writing and reading text files|files,writestring,readstring,path,file|Files.writeString(path, text) writes and closes a text file in one call, and Files.readString(path) reads it back. Both take a Path and use UTF-8 by default in Java 11+.
